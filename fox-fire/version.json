@@ -1,1 +1,4 @@
-{ "latest": "1.13.13" }
+{
+  "appVersion": "1.13.13"
+  "macVersion": "1.13.13"
+}
